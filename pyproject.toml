@@ -1,5 +1,5 @@
 [project]
-name = "reddit-summarizer-mcp"
+name = "iflow-mcp_sinanefeozler-reddit-summarizer-mcp"
 version = "0.1.0"
 description = "Reddit summarizer mcp server"
 readme = "README.md"
@@ -11,3 +11,6 @@ dependencies = [
     "mcp[cli]>=1.11.0",
     "python-dotenv>=1.1.1",
 ]
+
+[project.scripts]
+reddit-summarizer-mcp = "server:main"
